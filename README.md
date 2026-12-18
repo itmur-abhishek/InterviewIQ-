@@ -1,3 +1,4 @@
+Suppose you’re applying for an AI engineering internship and your résumé lists a news verification tool. Here’s an example of how you might use InterviewIQ to improve an answer.
 [README(1) (1).md](https://github.com/user-attachments/files/36565276/README.1.1.md)
 <h1 align="center">InterviewIQ</h1>
 
